@@ -1,6 +1,5 @@
 ## Table of Contents
-* Features
-
+* [General Features](https://github.com/antero111/plugin-presets/wiki/General-Features)
 * Custom setting usage
    * [Screen Markers](https://github.com/antero111/plugin-presets/wiki/Screen-Markers)
    * [Ground Markers](https://github.com/antero111/plugin-presets/wiki/Ground-Markers)
