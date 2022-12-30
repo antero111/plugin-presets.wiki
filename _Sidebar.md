@@ -1,6 +1,7 @@
 ## Table of Contents
 * [FAQ](https://github.com/antero111/plugin-presets/wiki/FAQ)
 * [General Features](https://github.com/antero111/plugin-presets/wiki/General-Features)
+* [RuneLite configuration introduction](https://github.com/antero111/plugin-presets/wiki/RuneLite-configuration-introduction)
 * [Plugin Development](https://github.com/antero111/plugin-presets/wiki/Plugin-Development)
 * Custom setting usage
    * [Screen Markers](https://github.com/antero111/plugin-presets/wiki/Screen-Markers)
