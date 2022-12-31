@@ -12,7 +12,7 @@ Configurations in the settings file are stored in a particular format. For examp
 
 These settings in this particular format are used and handled with [ConfigManager](https://static.runelite.net/api/runelite-client/net/runelite/client/config/ConfigManager.html) found in the RuneLite client api. When RuneLite starts it looks at your settings file and sets your clients configurations to match the settings file.
  
-### How Plugin Presets Work
+### How Plugin Presets work
 
 Plugin Presets handle presets with one simple loop. When Plugin Presets starts, it creates a copy of your current RuneLite configurations by listing all your plugins with PluginManagers [getPlugins](https://static.runelite.net/api/runelite-client/net/runelite/client/plugins/PluginManager.html#getPlugins()) and parses every plugin configurations with ConfigManager and stores them in the Plugin Preset format. Current configurations are used to determine whether a preset matches with your current configurations.
 
