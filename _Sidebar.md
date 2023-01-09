@@ -3,6 +3,8 @@
 * [General Features](https://github.com/antero111/plugin-presets/wiki/General-Features)
 * [RuneLite configuration introduction](https://github.com/antero111/plugin-presets/wiki/RuneLite-configuration-introduction)
 * [Plugin Development](https://github.com/antero111/plugin-presets/wiki/Plugin-Development)
+* Preset Examples
+   * [Client size](https://github.com/antero111/plugin-presets/wiki/Client-size-presets)
 * Custom setting usage
    * [Screen Markers](https://github.com/antero111/plugin-presets/wiki/Screen-Markers)
    * [Ground Markers](https://github.com/antero111/plugin-presets/wiki/Ground-Markers)
