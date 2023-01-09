@@ -1,5 +1,3 @@
-## Client size presets
-
 You can make client size preset by storing fixed client sizes to presets.
 
 To create 2 presets with different client sizes do the following:
