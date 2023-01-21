@@ -41,10 +41,12 @@ Presets can be bound to custom keybinds by clicking the _Not set_ text. After cl
 ## Preset auto updating
 
 Presets can be marked to be automatically updated after your current plugin configurations change. Auto updating can be useful for keeping some base preset automatically up to date or automatically handling account spesific presets.
+
 ![kuva](https://user-images.githubusercontent.com/60603897/213887934-1c77611b-9d8d-45aa-9a00-7600369ff0be.png)
 
+To enable preset auto updater, right click the preset toggle switch and choose "Toggle auto update" or click the auto update button on the preset edit panel. Only one preset can be auto updated at time, this is to avoid presets collapsing and modifying each others configurations. Multiple presets can be bound to be auto updated but only the currently active [auto updated] preset will be auto updated.
 
-To enable preset auto updater, right click the preset toggle switch and choose "Toggle auto update" or click the auto update button on the preset edit panel. Only one preset can be auto updated at time, this is to avoid presets collapsing and modifying each others configurations.
+> Preset auto updating worsk as if you clicked the "Update all" button every time you change some RuneLite plugin setting
 
 ## Focus activation
 
