@@ -38,6 +38,14 @@ Presets can be bound to custom keybinds by clicking the _Not set_ text. After cl
 
 ![keybind_demo](https://user-images.githubusercontent.com/60603897/210084333-3e714bfe-3951-4d9c-9348-36e7a9354eef.gif)
 
+## Preset auto updating
+
+Presets can be marked to be automatically updated after your current plugin configurations change. Auto updating can be useful for keeping some base preset automatically up to date or automatically handling account spesific presets.
+![kuva](https://user-images.githubusercontent.com/60603897/213887934-1c77611b-9d8d-45aa-9a00-7600369ff0be.png)
+
+
+To enable preset auto updater, right click the preset toggle switch and choose "Toggle auto update" or click the auto update button on the preset edit panel. Only one preset can be auto updated at time, this is to avoid presets collapsing and modifying each others configurations.
+
 ## Focus activation
 
 Presets can be loaded based on RuneLite client focus or unfocus. You can set the desired focus activation by right-clicking the load preset icon. Client unfocus can happen when alt tabbing to another window, opening some other RuneLite sidebar panel, opening some context menu or popup. You can temporarily pause the focus activation by clicking the play/pause button in the top right corner. One should **pause the focus activation** if making changes to preset configurations (editing configurations, keybinds or renaming presets) or editing other RuneLite plugin configurations.
