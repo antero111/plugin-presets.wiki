@@ -1,6 +1,6 @@
 # Plugin Presets general features
 
-Plugin presets adds the ability to create presets from your RuneLite plugin configurations. You can use this plugin to create presets e.g. for specific bossing scenarios, simple configuration toggles e.g. toggling player indicators for wilderness or setting specific audio volume, turning off some settings when the client is not focused to lower performance or make use of custom settings to have multiple [screen marker setups](https://github.com/antero111/plugin-presets/wiki/Screen-Markers).
+Plugin presets adds the ability to create presets from your RuneLite plugin configurations. You can use this plugin to create presets e.g. for specific bossing scenarios, simple configuration toggles e.g. toggling player indicators for wilderness, setting specific audio volume, turning off some settings when the client is not focused to lower performance or make use of custom settings to have multiple [screen marker setups](https://github.com/antero111/plugin-presets/wiki/Screen-Markers).
 
 ![plugin_presets_demo](https://user-images.githubusercontent.com/60603897/210091319-d6ca80cf-a2bc-4cad-9f06-a941f7d6dd62.gif)
 
@@ -16,7 +16,7 @@ Download the Plugin Presets plugin from the RuneLite Plugin Hub and enable it.
 
 Click the green + sign to create a new empty _plugin preset_. Plugin Presets are text files that are stored in your presets folder at `~/.runelite/presets/` or alternatively in your RuneLite configurations in `~/.runelite/settings.properties` file and they store any configurations that you can edit from the RuneLite configuration sidepanel.
 
-The orange switch indicates whether the preset's saved configurations **match** your current configurations. Loading a preset will copy all of those setting in the preset file to your current RuneLite configurations as if you manually changed all of your plugin configurations to match the presets ones. If the switch is off, it means that some of your configurations don't match the presets configurations.
+The orange switch indicates whether the preset's saved configurations **match** your current configurations. Loading a preset will copy all of those settings in the preset file to your current RuneLite configurations as if you manually changed all of your plugin configurations to match the preset. If the switch is off, it means that some of your configurations don't match the presets configurations.
 
 The cog icon in the preset panel opens the preset editor. In the editor view you can view, add, update and remove plugin configurations from your plugin presets. The checkboxes visualize whether or not the preset has stored any configurations to a certain plugin. If the checkbox is checked, that preset has stored some configurations and loading it will enable those configurations for you.
 
@@ -36,6 +36,8 @@ Presets can be bound to custom keybinds by clicking the _Not set_ text. After cl
 
 > A single keybind only enables one preset, so if you want to enable multiple presets with one keybind, consider creating a single preset containing the configurations from the presets you wish to enable.
 
+Remove a keybind by editing a keybind and clear it with backspace and then save or hit enter.
+
 ![keybind_demo](https://user-images.githubusercontent.com/60603897/210084333-3e714bfe-3951-4d9c-9348-36e7a9354eef.gif)
 
 ## Preset auto updating
@@ -46,7 +48,7 @@ Presets can be marked to be automatically updated after your current plugin conf
 
 To enable preset auto updater, right click the preset toggle switch and choose "Toggle auto update" or click the auto update button on the preset edit panel. Only one preset can be auto updated at time, this is to avoid presets collapsing and modifying each others configurations. Multiple presets can be bound to be auto updated but only the currently active [auto updated] preset will be auto updated.
 
-> Preset auto updating worsk as if you clicked the "Update all" button every time you change some RuneLite plugin setting
+> Preset auto updating works as if you clicked the "Update all" button every time you change some RuneLite plugin setting
 
 ## Focus activation
 
@@ -62,7 +64,7 @@ Some plugins have settings that are not configurable from the configurations tab
 
 Custom settings require the config's _configName_ and the custom settings _settingKey_. You can find those from your `settings.properties` file in `~/.runelite/` folder. **There is no guarantee that custom settings will work correctly, since most of these settings are not meant to be changed on the fly. Use this feature at your own risk.**
 
-Custom settings in your configs are marked with a (C). If you uncheck a custom setting, it will be removed from your preset.
+Custom settings in your configs are marked with a (C).
 
 See wiki for custom setting usage help.
 
@@ -72,6 +74,6 @@ Your presets are stored in the `~/.runelite/presets/` folder or alternatively in
 
 You can share these _.json_ files with others, they don't contain information about your account, Discord or Twitch. Alternatively you can click the copy icon in the preset panel to copy the preset's data to your clipboard for easier sharing e.g. through Discord, Pastebin etc...
 
-To "install" new presets, paste the .json file to the preset folder and then press the "refresh presets" button. Alternatively you can right-click the green + sign to import presets from clipboard. You can easily access your preset folder by right-clicking the Plugin Preset icon in the RuneLite sidebar.
+To "install" new presets, paste the .json file to the preset folder and then right click the green + and select "refresh presets". Alternatively you can right-click the green + sign to import presets from clipboard. You can easily access your preset folder by right-clicking the Plugin Preset icon in the RuneLite sidebar.
 
-Note that external presets might contain configurations different to yours, so when enabling presets from others, they might have changed e.g. keybinds that you might have set up differently! In the edit panel, you can view the plugins that the preset has some configurations. Alternatively you can view the raw [json](https://en.wikipedia.org/wiki/JSON) by copying it and pasting it to a [json viewer](http://jsonviewer.stack.hu/). **When sending presets to others, make sure to always double-check for sensitive information!**
+Note that external presets might contain configurations different to yours or some configurations to Plugin Hub plugins you haven't installed, so when enabling presets from others, they might have changed e.g. keybinds that you might have set up differently! In the edit panel, you can view the plugins that the preset has some configurations. Alternatively you can view the raw [json](https://en.wikipedia.org/wiki/JSON) by copying it and pasting it to a [json viewer](http://jsonviewer.stack.hu/). **When sending presets to others, make sure to always double-check for sensitive information!**
