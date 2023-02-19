@@ -4,6 +4,7 @@
 * [RuneLite configuration introduction](https://github.com/antero111/plugin-presets/wiki/RuneLite-configuration-introduction)
 * [Plugin Development](https://github.com/antero111/plugin-presets/wiki/Plugin-Development)
 * Preset Examples
+   * [Plugin togglers](https://github.com/antero111/plugin-presets/wiki/Plugin-toggler-presets)
    * [Client size](https://github.com/antero111/plugin-presets/wiki/Client-size-presets)
    * [Auto updated character presets](https://github.com/antero111/plugin-presets/wiki/Auto-updated-character-presets)
 * Custom setting usage
