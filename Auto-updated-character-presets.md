@@ -11,4 +11,4 @@ Downloading plugins from the plugin hub will not get added to the presets automa
 
 ![kuva](https://user-images.githubusercontent.com/60603897/214243183-239b4d82-fe50-4c66-99f0-6000519b167a.png)
 
-> Please note that Plugin Presets might not be the best mean to handle per account RuneLite configurations e.g. for having different loot trackers on each account. Prefer to use RuneLites means of [playing with multiple accounts](https://github.com/runelite/runelite/wiki/General-Features#playing-with-multiple-accounts). Character presets work best if you only need to change RuneLite settings between characters.
+> Please note that Plugin Presets might not be the best mean to handle per account RuneLite configurations e.g. for having different loot trackers on each account. Prefer to use RuneLites means of handling profiles. Character presets work best if you only need to change RuneLite settings between characters.
