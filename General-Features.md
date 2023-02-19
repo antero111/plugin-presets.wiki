@@ -6,7 +6,7 @@ Plugin presets adds the ability to create presets from your RuneLite plugin conf
 
 Plugin Presets can handle RuneLite configurations in mass and you can add custom settings that are not in the plugin for full custom control. Full usage requires [some knowledge](https://github.com/antero111/plugin-presets/wiki/RuneLite-configuration-introduction) of the way how RuneLite handles its plugin configurations. There is no predefined way of using Plugin Presets, its more about what you might need and the plugin tries to give you means to implement it on your own.
 
-> Please note that Plugin Presets might not be the best mean to handle per account RuneLite configurations e.g. for having different loot trackers on each account. Prefer to use RuneLites means of [playing with multiple accounts](https://github.com/runelite/runelite/wiki/General-Features#playing-with-multiple-accounts).
+> Please note that Plugin Presets might not be the best mean to handle per account RuneLite configurations e.g. for having different loot trackers or ge history on each account. Prefer to use RuneLites built-in profiles. See [the difference](https://github.com/antero111/plugin-presets/wiki/FAQ#isnt-this-the-same-as-the-core-clients-profiles).
 
 Below are some of the core features described in detail.
 
