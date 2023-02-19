@@ -1,6 +1,6 @@
 # Plugin Presets general features
 
-Plugin presets adds the ability to create presets from your RuneLite plugin configurations. You can use this plugin to create presets e.g. for specific bossing scenarios, simple configuration toggles e.g. toggling player indicators for wilderness, setting specific audio volume, turning off some settings when the client is not focused to lower performance or make use of custom settings to have multiple [screen marker setups](https://github.com/antero111/plugin-presets/wiki/Screen-Markers).
+Plugin presets adds the ability to create presets from your RuneLite plugin configurations. You can use this plugin to create presets e.g. for specific bossing scenarios, simple [plugin toggles](https://github.com/antero111/plugin-presets/wiki/Plugin-toggler-presets) e.g. for toggling player indicators for wilderness, setting specific audio volume, turning off some settings when the client is not focused to lower performance or make use of custom settings to have multiple [screen marker setups](https://github.com/antero111/plugin-presets/wiki/Screen-Markers).
 
 ![plugin_presets_demo](https://user-images.githubusercontent.com/60603897/210091319-d6ca80cf-a2bc-4cad-9f06-a941f7d6dd62.gif)
 
