@@ -7,7 +7,7 @@ To create 2 presets with different client sizes do the following:
 > That preset now stores your game size
 3. In RuneLite settings modify your game size to something different
 * You must edit the "Game size" setting in the RuneLite plugin configurations. Resizing the client window is not enough.
-4. **Copy** and import the previously created preset, name the copied preset, edit it and click "Update all"
+4. Duplicate the previously created preset, name the new preset, edit it and click "Update all"
 
 Now you have 2 preset that store different client sizes.
 
