@@ -11,4 +11,6 @@ To create 2 presets with different client sizes do the following:
 
 Now you have 2 preset that store different client sizes.
 
-These could be paired with [focus activation](https://github.com/antero111/plugin-presets/wiki/General-Features#focus-activation) to minimize the client size when not focused to the client.
+Presets like this could be paired with [focus activation](https://github.com/antero111/plugin-presets/wiki/General-Features#focus-activation) to minimize the client size when not focused to the client.
+
+For more presice controlling of client size features check [Client Resizer](https://runelite.net/plugin-hub/show/client-resizer) plugin by YvesW.
