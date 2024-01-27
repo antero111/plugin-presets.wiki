@@ -1,3 +1,7 @@
+**This feature currently does not work correctly due to changes made to core client after the ui update.**
+
+***
+
 You can make client size preset by storing fixed client sizes to presets.
 
 To create 2 presets with different client sizes do the following:
