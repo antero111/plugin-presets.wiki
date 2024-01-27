@@ -12,3 +12,4 @@
    * [Ground Markers](https://github.com/antero111/plugin-presets/wiki/Ground-Markers)
    * [Multiple note data profiles](https://github.com/antero111/plugin-presets/wiki/Multiple-note-data-profiles)
    * [Bank tags](https://github.com/antero111/plugin-presets/wiki/Bank-tags)
+   * [Prayer Order](https://github.com/antero111/plugin-presets/wiki/Prayer-order-presets)
